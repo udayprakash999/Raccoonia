@@ -193,7 +193,7 @@ header button a:hover {
   border-radius: 15px;
   transition: 0.3s ease;
 }
-.funfacts {
+.funfacts, .shop {
   padding: 1rem;
   background: linear-gradient(rgb(21, 1, 1), rgb(17, 17, 17));
   text-align: center;
