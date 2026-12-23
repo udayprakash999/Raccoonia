@@ -7,7 +7,6 @@
   box-sizing: border-box;
   text-decoration: none;
   list-style: none;
-  transition: 0.3s ease;
 }
 body {
   width: 100%;
@@ -225,4 +224,70 @@ header button a:hover {
 .f-card p {
   color: rgba(245, 245, 220, 0.451);
   font-family: cursive;
+}
+.shop{
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+  gap: 30px;
+  align-items: start;
+}
+.shop-card{
+  background-color:white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  transition: 0.3s ease;
+}
+.shop-card:hover{
+  transform: translateY(-10px);
+   box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+.shop-image{
+  width: 100%;
+  height: 230px;
+  background: #f5e4d0;
+}
+.shop-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.shop-info{
+  padding: 20px;
+  text-align: center;
+}
+.shop-info h3{
+  color: #54321f;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.shop-info p{
+  color: #777;
+  font-size: 14px;
+}
+.shop-info .price{
+  color:#964d2b;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.shop button{
+  outline: none;
+  border: none;
+}
+.buyBtn{
+  text-decoration: none;
+  display: block;
+  background-color: #754323;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+  
+}
+.buyBtn:hover{
+  background: #a5693e;
 }
