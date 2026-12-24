@@ -1,32 +1,16 @@
 # RACCOONIA
-- A website made for people who love raccoons. 
-- Raccoonia is a Fun little project where you can explore more about Raccoons.
 
-# Demo
+## What It Is
 
-[View](https://udayprakash999.github.io/Raccoonia/)
+A fun Little website made for people who love raccoons. it is a place where you can explore cute raccoon pictures, learn some interesting facts about them and even check out a shop with raccoon themed products.
 
-# Project Screenshot
+## Why I Made It
 
-![project Screenshot](./ss.png)
+honestly, raccoons are pretty cool and I thought it would be fun to make a whole website dedicated to them.
 
-# About
+## How I Made It
 
-- Fun website based on raccoons. it has gallery where you can see different raccoon pictures, a fun facts section to learn more about them and a about page and a shop with raccoon theme products.
-
-# Features
-
-- Raccoon Themed Homepage
-- Immage gallery
-- interesting raccoon facts
-- about page
-- raccoon themed shop
-- smooth hover effects
-- image zoom effects
-- dark BG overlay
-- simple and attractive UI
-
-# Tech Stack
+Tech Stack
 
 - HTML5
 - CSS3
@@ -37,19 +21,20 @@
 - FLEXBOX
 - DOM Manupulation
 
-# What i learned
+The website has multiple pages, including a homepage, an image gallery, a fun fact section, an about page and a raccoon themed shop. i also added hover effects, image zoom effects and dark BG overlays.
 
-- Multi-page website using html.
-- styling website using css.
-- working with bg images.
-- Improving the look and feel of a website.
-- overlay using CSS 
+## What I Learned And What I Struggled With
+
+This project helped me get more comfortable with building multi-page and playing around CSS. I got to experiment with Background images, overlays, hover effects and different layout using grid and flexbox
 
 # AI Usage
 
 - AI is not used in any way in the process of designing and developing this project.
 
-# Author
+# Project Screenshot
 
-**UDAY PRAKASH GUPTA**
-- GitHub: [@udayprakash999](https://github.com/udayprakash999)
+![project Screenshot](./ss.png)
+![project Screenshot](./ss%20(1).png)
+![project Screenshot](./ss%20(2).png)
+![project Screenshot](./ss%20(3).png)
+![project Screenshot](./ss%20(4).png)
